@@ -2,7 +2,7 @@
 
 **Full Stack + GenAI Engineer** building agentic AI systems that actually ship to production.
 
-1.5+ years at Damco Solutions — engineering RAG pipelines, LLM-integrated microservices, and multi-agent systems using Azure OpenAI, LangChain, LangGraph, and MCP framework.
+I engineer RAG pipelines, LLM-integrated microservices, and multi-agent systems using Azure OpenAI, LangChain, LangGraph, and MCP framework.
 
 ---
 
